@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+
+# Assets (sprites, frames, sounds)
+assets/**/*.png
+assets/**/*.jpg
+assets/**/*.jpeg
+assets/**/*.gif
+assets/**/*.wav
+assets/**/*.mp3
+assets/**/*.ogg
+
+# Cache / temp
+assets/**/temp/
+assets/**/cache/
+
+# Builds
+build/
+dist/
+
+# Virtual env
+venv/
+.env
+
+# OS
+Thumbs.db
+.DS_Store
